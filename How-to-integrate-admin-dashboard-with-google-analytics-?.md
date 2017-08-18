@@ -5,7 +5,7 @@ I integrated google analytics too admin dashboard of flashboard and you can easi
 
 ###  Configuration
 
-#### . 1. Login into your Google Analytics Account . 
+####  1. Login into your Google Analytics Account . 
 Under the Admin select your account, select View Settings, under basic settings you will see your View ID.
 Define GOOGLE_VIEWID in env file and set your view id as first step. 
 `/config/dev.env.js`
